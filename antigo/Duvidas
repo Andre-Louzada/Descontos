@@ -1,0 +1,8 @@
+
+Pensando na responsabilidade unica, a classe desc tem duas responsabilidades: construir 
+os cupons e verificar se eles podem ser aplicados, como corrigir?
+
+só pode ter um desconto aplicado. quer dizer que só posso ter um cupom no geral
+ou posso ter um cupom para o preco da compra e outro para a entrega?
+
+aplicarDesconto() está correto em Pedido.java?
